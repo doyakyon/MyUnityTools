@@ -1,5 +1,5 @@
 これはUnityで使用できる便利なスクリプトをまとめたリポジトリです。
 現在、以下の機能をもつスクリプトがあります。
 
-SeasonalTreeManager:四季によって表示するオブジェクトをシーンロード時に更新する
-SeasonalMaterialSwitcher:式によってオブジェクトをマテリアルをシーンロード時に更新する
+SeasonalTreeManager:四季によって表示するオブジェクトを変える奴
+SeasonalMaterialSwitcher:四季によってオブジェクトのマテリアルを変える奴
