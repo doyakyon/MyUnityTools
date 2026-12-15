@@ -1,5 +1,5 @@
-Unityで使用できるスクリプトをまとめたものです。
+Unityで使用できるスクリプトをまとめたものです。<br>
 現在、以下の機能をもつスクリプトがあります。
 
-SeasonalTreeManager:四季によって表示するオブジェクトを変える奴
+SeasonalTreeManager:四季によって表示するオブジェクトを変える奴<br>
 SeasonalMaterialSwitcher:四季によってオブジェクトのマテリアルを変える奴
